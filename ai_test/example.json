@@ -1,0 +1,19 @@
+{
+ "note": "Made with our own simulation and a glued support, only to show the format. Not an AI answer.",
+ "task": {
+  "part": "Plate with a hole",
+  "size": 30.0,
+  "load": 100.0,
+  "thickness": 5.0
+ },
+ "numbers": {
+  "support_force": 25000.0,
+  "movement": 0.05135,
+  "area": 4823.78964,
+  "thickness": 5.0,
+  "max_stress": 250.45292,
+  "sideways_force": 4183.02638,
+  "thinning": 0.00689,
+  "finer_max_stress": 269.78332
+ }
+}

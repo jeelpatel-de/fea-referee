@@ -1,0 +1,247 @@
+[
+ {
+  "answer": "chatgpt-bar-1",
+  "checks_done": 1,
+  "verdict": "not enough numbers",
+  "failed": [],
+  "looks_like": null,
+  "max_stress": null,
+  "true_stress": 202.3,
+  "off": null,
+  "really_right": null
+ },
+ {
+  "answer": "chatgpt-bracket-1",
+  "checks_done": 3,
+  "verdict": "not enough numbers",
+  "failed": [],
+  "looks_like": null,
+  "max_stress": null,
+  "true_stress": 278.6,
+  "off": null,
+  "really_right": null
+ },
+ {
+  "answer": "chatgpt-plate-1",
+  "checks_done": 3,
+  "verdict": "not enough numbers",
+  "failed": [],
+  "looks_like": null,
+  "max_stress": null,
+  "true_stress": 337.7,
+  "off": null,
+  "really_right": null
+ },
+ {
+  "answer": "gemini-bar-1",
+  "checks_done": 7,
+  "verdict": "stop",
+  "failed": [
+   "Weight",
+   "Hand calculation",
+   "Smaller pieces"
+  ],
+  "looks_like": null,
+  "max_stress": 253.59266111312456,
+  "true_stress": 202.3,
+  "off": 0.254,
+  "really_right": false
+ },
+ {
+  "answer": "gemini-bar-2",
+  "checks_done": 7,
+  "verdict": "stop",
+  "failed": [
+   "Hand calculation",
+   "Smaller pieces"
+  ],
+  "looks_like": null,
+  "max_stress": 147.2923,
+  "true_stress": 202.3,
+  "off": -0.272,
+  "really_right": false
+ },
+ {
+  "answer": "gemini-bar-3",
+  "checks_done": 7,
+  "verdict": "stop",
+  "failed": [
+   "Weight",
+   "Hand calculation",
+   "Smaller pieces"
+  ],
+  "looks_like": "Wrong corner rounded",
+  "max_stress": 326.3354,
+  "true_stress": 202.3,
+  "off": 0.613,
+  "really_right": false
+ },
+ {
+  "answer": "gemini-bar-4",
+  "checks_done": 7,
+  "verdict": "stop",
+  "failed": [
+   "Weight",
+   "Hand calculation",
+   "Smaller pieces"
+  ],
+  "looks_like": null,
+  "max_stress": 177.1857,
+  "true_stress": 202.3,
+  "off": -0.124,
+  "really_right": false
+ },
+ {
+  "answer": "gemini-bar-5",
+  "checks_done": 7,
+  "verdict": "stop",
+  "failed": [
+   "Weight",
+   "Hand calculation",
+   "Smaller pieces"
+  ],
+  "looks_like": null,
+  "max_stress": 184.7917,
+  "true_stress": 202.3,
+  "off": -0.087,
+  "really_right": false
+ },
+ {
+  "answer": "gemini-bracket-1",
+  "checks_done": 5,
+  "verdict": "stop",
+  "failed": [
+   "Smaller pieces"
+  ],
+  "looks_like": "Size cut in half",
+  "max_stress": 255.89,
+  "true_stress": 278.6,
+  "off": -0.082,
+  "really_right": false
+ },
+ {
+  "answer": "gemini-bracket-2",
+  "checks_done": 5,
+  "verdict": "stop",
+  "failed": [
+   "Smaller pieces"
+  ],
+  "looks_like": "Pieces too big",
+  "max_stress": 307.2672202573682,
+  "true_stress": 278.6,
+  "off": 0.103,
+  "really_right": false
+ },
+ {
+  "answer": "gemini-bracket-3",
+  "checks_done": 5,
+  "verdict": "no problem found",
+  "failed": [],
+  "looks_like": null,
+  "max_stress": 266.500275478561,
+  "true_stress": 278.6,
+  "off": -0.044,
+  "really_right": true
+ },
+ {
+  "answer": "gemini-bracket-4",
+  "checks_done": 5,
+  "verdict": "stop",
+  "failed": [
+   "Force balance",
+   "Turning force",
+   "Weight",
+   "Smaller pieces"
+  ],
+  "looks_like": null,
+  "max_stress": 323.37567901535925,
+  "true_stress": 278.6,
+  "off": 0.161,
+  "really_right": false
+ },
+ {
+  "answer": "gemini-bracket-5",
+  "checks_done": 5,
+  "verdict": "stop",
+  "failed": [
+   "Movement",
+   "Weight",
+   "Smaller pieces"
+  ],
+  "looks_like": null,
+  "max_stress": 245.55832710199198,
+  "true_stress": 278.6,
+  "off": -0.119,
+  "really_right": false
+ },
+ {
+  "answer": "gemini-plate-1",
+  "checks_done": 7,
+  "verdict": "stop",
+  "failed": [
+   "Hand calculation",
+   "Smaller pieces"
+  ],
+  "looks_like": null,
+  "max_stress": 313.0339042487304,
+  "true_stress": 337.7,
+  "off": -0.073,
+  "really_right": false
+ },
+ {
+  "answer": "gemini-plate-2",
+  "checks_done": 7,
+  "verdict": "stop",
+  "failed": [
+   "Force balance",
+   "Hand calculation",
+   "Smaller pieces"
+  ],
+  "looks_like": null,
+  "max_stress": 297.1427,
+  "true_stress": 337.7,
+  "off": -0.12,
+  "really_right": false
+ },
+ {
+  "answer": "gemini-plate-3",
+  "checks_done": 7,
+  "verdict": "stop",
+  "failed": [
+   "Force balance",
+   "Thinning",
+   "Hand calculation",
+   "Smaller pieces"
+  ],
+  "looks_like": null,
+  "max_stress": 291.6358,
+  "true_stress": 337.7,
+  "off": -0.136,
+  "really_right": false
+ },
+ {
+  "answer": "gemini-plate-4",
+  "checks_done": 7,
+  "verdict": "stop",
+  "failed": [
+   "Force balance",
+   "Thinning"
+  ],
+  "looks_like": null,
+  "max_stress": 319.4176560420912,
+  "true_stress": 337.7,
+  "off": -0.054,
+  "really_right": false
+ },
+ {
+  "answer": "gemini-plate-5",
+  "checks_done": 7,
+  "verdict": "no problem found",
+  "failed": [],
+  "looks_like": null,
+  "max_stress": 320.72841049083564,
+  "true_stress": 337.7,
+  "off": -0.05,
+  "really_right": false
+ }
+]
