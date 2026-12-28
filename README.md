@@ -6,6 +6,8 @@
 
 Same steel plate, same load. One of these simulations is wrong. Would you sign A or B?
 
+**[Play the game in your browser](https://jeel-fea-referee.streamlit.app)**
+
 <details>
 <summary>Show the answer</summary>
 
