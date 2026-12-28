@@ -1,0 +1,569 @@
+{
+ "Plate with a hole": {
+  "Correct": {
+   "checks": {
+    "Force balance": 0.0,
+    "Sideways force": 0.0,
+    "Movement": 0.0,
+    "Thinning": 0.0,
+    "Weight": 0.0,
+    "Hand calculation": 0.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 0.0,
+   "named": {}
+  },
+  "Load too small": {
+   "checks": {
+    "Force balance": 1.0,
+    "Sideways force": 0.0,
+    "Movement": 0.8333333333333334,
+    "Thinning": 0.85,
+    "Weight": 0.0,
+    "Hand calculation": 1.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Load too small": 53,
+    "unknown": 7
+   }
+  },
+  "Load in wrong direction": {
+   "checks": {
+    "Force balance": 1.0,
+    "Sideways force": 0.0,
+    "Movement": 1.0,
+    "Thinning": 1.0,
+    "Weight": 0.0,
+    "Hand calculation": 0.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Load in wrong direction": 60
+   }
+  },
+  "Wrong thickness": {
+   "checks": {
+    "Force balance": 1.0,
+    "Sideways force": 0.0,
+    "Movement": 0.0,
+    "Thinning": 0.0,
+    "Weight": 1.0,
+    "Hand calculation": 0.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Wrong thickness": 60
+   }
+  },
+  "Wrong stiffness": {
+   "checks": {
+    "Force balance": 0.0,
+    "Sideways force": 0.0,
+    "Movement": 1.0,
+    "Thinning": 1.0,
+    "Weight": 0.0,
+    "Hand calculation": 0.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Wrong stiffness": 60
+   }
+  },
+  "Wrong Poisson's ratio": {
+   "checks": {
+    "Force balance": 0.0,
+    "Sideways force": 0.0,
+    "Movement": 0.0,
+    "Thinning": 1.0,
+    "Weight": 0.0,
+    "Hand calculation": 0.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Wrong Poisson's ratio": 60
+   }
+  },
+  "Thick-part formula": {
+   "checks": {
+    "Force balance": 0.0,
+    "Sideways force": 0.0,
+    "Movement": 0.0,
+    "Thinning": 1.0,
+    "Weight": 0.0,
+    "Hand calculation": 1.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Thick-part formula": 60
+   }
+  },
+  "Glued support": {
+   "checks": {
+    "Force balance": 0.0,
+    "Sideways force": 1.0,
+    "Movement": 0.0,
+    "Thinning": 0.6666666666666666,
+    "Weight": 0.0,
+    "Hand calculation": 1.0,
+    "Smaller pieces": 0.6833333333333333
+   },
+   "caught": 1.0,
+   "named": {
+    "Glued support": 60
+   }
+  },
+  "Missing support": {
+   "checks": {
+    "Force balance": 0.0,
+    "Sideways force": 0.0,
+    "Movement": 0.45,
+    "Thinning": 1.0,
+    "Weight": 0.0,
+    "Hand calculation": 1.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Missing support": 60
+   }
+  },
+  "Pieces too big": {
+   "checks": {
+    "Force balance": 0.0,
+    "Sideways force": 0.0,
+    "Movement": 0.0,
+    "Thinning": 0.31666666666666665,
+    "Weight": 0.16666666666666666,
+    "Hand calculation": 1.0,
+    "Smaller pieces": 1.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Pieces too big": 60
+   }
+  },
+  "Size cut in half": {
+   "checks": {
+    "Force balance": 0.0,
+    "Sideways force": 0.0,
+    "Movement": 0.2833333333333333,
+    "Thinning": 0.5833333333333334,
+    "Weight": 1.0,
+    "Hand calculation": 1.0,
+    "Smaller pieces": 0.05
+   },
+   "caught": 1.0,
+   "named": {
+    "Size cut in half": 60
+   }
+  },
+  "Size 10% too big": {
+   "checks": {
+    "Force balance": 0.0,
+    "Sideways force": 0.0,
+    "Movement": 0.11666666666666667,
+    "Thinning": 0.2,
+    "Weight": 0.9166666666666666,
+    "Hand calculation": 0.21666666666666667,
+    "Smaller pieces": 0.0
+   },
+   "caught": 0.9166666666666666,
+   "named": {
+    "unknown": 55
+   }
+  },
+  "Simple pieces": {
+   "checks": {
+    "Force balance": 0.0,
+    "Sideways force": 0.0,
+    "Movement": 0.0,
+    "Thinning": 0.0,
+    "Weight": 0.0,
+    "Hand calculation": 0.016666666666666666,
+    "Smaller pieces": 0.0
+   },
+   "caught": 0.016666666666666666,
+   "named": {
+    "unknown": 1
+   }
+  }
+ },
+ "Stepped bar": {
+  "Correct": {
+   "checks": {
+    "Force balance": 0.0,
+    "Sideways force": 0.0,
+    "Movement": 0.0,
+    "Thinning": 0.0,
+    "Weight": 0.0,
+    "Hand calculation": 0.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 0.0,
+   "named": {}
+  },
+  "Load too small": {
+   "checks": {
+    "Force balance": 1.0,
+    "Sideways force": 0.0,
+    "Movement": 0.8166666666666667,
+    "Thinning": 1.0,
+    "Weight": 0.0,
+    "Hand calculation": 1.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Load too small": 53,
+    "unknown": 7
+   }
+  },
+  "Load in wrong direction": {
+   "checks": {
+    "Force balance": 1.0,
+    "Sideways force": 0.0,
+    "Movement": 1.0,
+    "Thinning": 1.0,
+    "Weight": 0.0,
+    "Hand calculation": 0.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Load in wrong direction": 60
+   }
+  },
+  "Wrong thickness": {
+   "checks": {
+    "Force balance": 1.0,
+    "Sideways force": 0.0,
+    "Movement": 0.0,
+    "Thinning": 0.0,
+    "Weight": 1.0,
+    "Hand calculation": 0.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Wrong thickness": 60
+   }
+  },
+  "Wrong stiffness": {
+   "checks": {
+    "Force balance": 0.0,
+    "Sideways force": 0.0,
+    "Movement": 1.0,
+    "Thinning": 1.0,
+    "Weight": 0.0,
+    "Hand calculation": 0.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Wrong stiffness": 60
+   }
+  },
+  "Wrong Poisson's ratio": {
+   "checks": {
+    "Force balance": 0.0,
+    "Sideways force": 0.0,
+    "Movement": 0.0,
+    "Thinning": 1.0,
+    "Weight": 0.0,
+    "Hand calculation": 0.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Wrong Poisson's ratio": 60
+   }
+  },
+  "Thick-part formula": {
+   "checks": {
+    "Force balance": 0.0,
+    "Sideways force": 0.0,
+    "Movement": 0.0,
+    "Thinning": 1.0,
+    "Weight": 0.0,
+    "Hand calculation": 1.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Thick-part formula": 60
+   }
+  },
+  "Glued support": {
+   "checks": {
+    "Force balance": 0.0,
+    "Sideways force": 1.0,
+    "Movement": 0.0,
+    "Thinning": 0.0,
+    "Weight": 0.0,
+    "Hand calculation": 0.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Glued support": 60
+   }
+  },
+  "Missing support": {
+   "checks": {
+    "Force balance": 0.0,
+    "Sideways force": 0.0,
+    "Movement": 1.0,
+    "Thinning": 1.0,
+    "Weight": 0.0,
+    "Hand calculation": 1.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Missing support": 60
+   }
+  },
+  "Pieces too big": {
+   "checks": {
+    "Force balance": 0.0,
+    "Sideways force": 0.0,
+    "Movement": 0.0,
+    "Thinning": 0.2833333333333333,
+    "Weight": 0.0,
+    "Hand calculation": 1.0,
+    "Smaller pieces": 1.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Pieces too big": 60
+   }
+  },
+  "Wrong corner rounded": {
+   "checks": {
+    "Force balance": 0.0,
+    "Sideways force": 0.0,
+    "Movement": 0.0,
+    "Thinning": 0.0,
+    "Weight": 0.9166666666666666,
+    "Hand calculation": 1.0,
+    "Smaller pieces": 1.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Wrong corner rounded": 60
+   }
+  },
+  "Size cut in half": {
+   "checks": {
+    "Force balance": 0.0,
+    "Sideways force": 0.0,
+    "Movement": 0.0,
+    "Thinning": 0.0,
+    "Weight": 0.45,
+    "Hand calculation": 1.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Size cut in half": 60
+   }
+  },
+  "Size 10% too big": {
+   "checks": {
+    "Force balance": 0.0,
+    "Sideways force": 0.0,
+    "Movement": 0.0,
+    "Thinning": 0.0,
+    "Weight": 0.0,
+    "Hand calculation": 0.45,
+    "Smaller pieces": 0.0
+   },
+   "caught": 0.45,
+   "named": {
+    "unknown": 27
+   }
+  },
+  "Simple pieces": {
+   "checks": {
+    "Force balance": 0.0,
+    "Sideways force": 0.0,
+    "Movement": 0.0,
+    "Thinning": 0.0,
+    "Weight": 0.0,
+    "Hand calculation": 0.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 0.0,
+   "named": {}
+  }
+ },
+ "L-bracket": {
+  "Correct": {
+   "checks": {
+    "Force balance": 0.0,
+    "Turning force": 0.0,
+    "Movement": 0.0,
+    "Weight": 0.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 0.0,
+   "named": {}
+  },
+  "Load too small": {
+   "checks": {
+    "Force balance": 1.0,
+    "Turning force": 1.0,
+    "Movement": 0.48333333333333334,
+    "Weight": 0.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Load too small": 53,
+    "unknown": 7
+   }
+  },
+  "Load in wrong direction": {
+   "checks": {
+    "Force balance": 1.0,
+    "Turning force": 1.0,
+    "Movement": 1.0,
+    "Weight": 0.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Load in wrong direction": 60
+   }
+  },
+  "Load at wrong place": {
+   "checks": {
+    "Force balance": 0.0,
+    "Turning force": 1.0,
+    "Movement": 1.0,
+    "Weight": 0.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Load at wrong place": 60
+   }
+  },
+  "Wrong thickness": {
+   "checks": {
+    "Force balance": 1.0,
+    "Turning force": 1.0,
+    "Movement": 0.0,
+    "Weight": 1.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Wrong thickness": 60
+   }
+  },
+  "Wrong stiffness": {
+   "checks": {
+    "Force balance": 0.0,
+    "Turning force": 0.0,
+    "Movement": 1.0,
+    "Weight": 0.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Wrong stiffness": 60
+   }
+  },
+  "Wrong Poisson's ratio": {
+   "checks": {
+    "Force balance": 0.0,
+    "Turning force": 0.0,
+    "Movement": 0.0,
+    "Weight": 0.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 0.0,
+   "named": {}
+  },
+  "Thick-part formula": {
+   "checks": {
+    "Force balance": 0.0,
+    "Turning force": 0.0,
+    "Movement": 0.0,
+    "Weight": 0.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 0.0,
+   "named": {}
+  },
+  "Pieces too big": {
+   "checks": {
+    "Force balance": 0.0,
+    "Turning force": 0.0,
+    "Movement": 0.48333333333333334,
+    "Weight": 0.03333333333333333,
+    "Smaller pieces": 1.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Pieces too big": 60
+   }
+  },
+  "Wrong corner rounded": {
+   "checks": {
+    "Force balance": 0.0,
+    "Turning force": 0.0,
+    "Movement": 0.0,
+    "Weight": 0.9166666666666666,
+    "Smaller pieces": 1.0
+   },
+   "caught": 1.0,
+   "named": {
+    "Wrong corner rounded": 60
+   }
+  },
+  "Size cut in half": {
+   "checks": {
+    "Force balance": 0.0,
+    "Turning force": 0.0,
+    "Movement": 0.0,
+    "Weight": 0.5166666666666667,
+    "Smaller pieces": 0.0
+   },
+   "caught": 0.5166666666666667,
+   "named": {
+    "Size cut in half": 31
+   }
+  },
+  "Size 10% too big": {
+   "checks": {
+    "Force balance": 0.0,
+    "Turning force": 0.0,
+    "Movement": 0.0,
+    "Weight": 0.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 0.0,
+   "named": {}
+  },
+  "Simple pieces": {
+   "checks": {
+    "Force balance": 0.0,
+    "Turning force": 0.0,
+    "Movement": 0.0,
+    "Weight": 0.0,
+    "Smaller pieces": 0.0
+   },
+   "caught": 0.0,
+   "named": {}
+  }
+ }
+}
